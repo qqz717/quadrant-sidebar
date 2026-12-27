@@ -2,22 +2,32 @@
 
 [简体中文](README.zh-CN.md) · [Agent install](#agent-install) · [Build and install](#build-and-install) · [Switch back](#switch-back)
 
-**Four projects, one release. Which threads need you?** Group threads from Storefront, Payments, Dashboard, and Notifications by priority. See which agents are working, which need approval or input, and which finished or failed.
+**One task spread across several projects? Bring its threads together and work in priority order.**
+
+Sort T3 Code threads into **four quadrants** by importance and urgency. Add **sections and subsections** within each quadrant. Switch between **In progress** and **Completed**, or choose **Only** to focus this window on one task.
+
+**Important and urgent → 1 Tonight’s release → 1.1 Duplicate charges**
+
+Storefront blocks double submits, Payments blocks duplicate charges, and Dashboard checks flagged orders. All three threads sit in one subsection and stay in their original projects.
 
 ![The same threads grouped by project on the left and by priority on the right, with four quadrants and two section levels. The store thread finishes and both section counts update.](docs/en/overview.gif)
 
-Watch the first thread under **Tonight’s release**. When it goes from **Working** to **Done**, the unread result brings the pending count from **3/5** to **4/5**. Pending includes approvals, input requests, guest requests, and unread completions. Working and failed threads don’t count toward it.
-
 For **T3 Code desktop v0.1.18** · Unofficial frontend patch · Real sidebar, sample data and a simulated backend.
 
-## What it solves
+## From a list of threads to a release checklist
 
-| When you ask… | What Quadrant Sidebar gives you |
-| --- | --- |
-| **How do I keep related threads together?** | Split the release section into `1.1 Duplicate charges` and `1.2 Late refunds`. Each thread stays in its original project. |
-| **Where do new threads and status go?** | Create threads from `+` right into a section and see how many threads need attention. |
-| **How do I jump across a busy sidebar?** | Search threads as usual, or click a quadrant in the top color legend to jump straight there. |
-| **Can two windows focus on different work?** | Filter Window B down to one launch checklist while Window A keeps the full board. |
+| What you want to do | How it works | Watch |
+| --- | --- | --- |
+| **Decide what comes first** | Put duplicate charges in the important and urgent quadrant. Keep follow-up tests in important but not urgent. Drag a thread between quadrants to change its priority. | [Set priority](docs/en/priority.gif) · [Drag](docs/en/drag.gif) |
+| **Organize projects and threads by task** | Split Tonight’s release into **1.1 Duplicate charges** and **1.2 Late refunds**. Use **+** in a section to create a project or thread, or drag in existing threads from different projects. | [Two levels](docs/en/sections.gif) · [Create](docs/en/create.gif) · [Group across projects](docs/en/projects.gif) |
+| **Clear finished work** | Settle one thread, or move the entire Duplicate charges subsection and its threads to **Completed**. Late refunds stays **In progress**. Move the subsection back if the bug returns. | [Complete and restore](docs/en/complete.gif) |
+| **Focus one window** | Choose **Only** or **Hide in this window** on a quadrant, section, or subsection. Keep Late refunds in one window and the full list in another. **Show all** restores the view without changing task status. | [Only](docs/en/only.gif) · [Hide and restore](docs/en/hide.gif) · [Two windows](docs/en/windows.gif) |
+
+**Filter threads by project.** Choose projects in the project menu. A project added to a section via **+ → New project** has its own header. Click it to collapse or expand its threads. Empty project headers may remain after filtering.
+
+**Snooze a thread.** It stays visible in its original section under **In progress**. In compact rows, the clock shows the time remaining until the thread wakes, or ∞ for an indefinite snooze. You can wake it manually at any time.
+
+## All feature demos
 
 <details>
 <summary><strong>Priorities & organization (5 demos)</strong> — priority dots, sections, cross-project & forks, drag, section management</summary>
@@ -59,6 +69,8 @@ In **In progress**, open **+** on any prioritized quadrant or section (not **Oth
 
 #### 7. Complete, restore & pending counts
 Each section header in **In progress** shows `pending/total` (threads awaiting approval, input, a request, or a completion you haven’t seen yet while the thread is in the `ready` state). Use **Mark section as completed** to move it to **Completed** (which shows totals), and **Move section to in progress** to bring it back. Both actions also update the completion status of threads in the section.
+
+In the overview, the Storefront thread goes from **Working** to **Done**. Its unread result raises the pending count from `2/3` to `3/3` for Duplicate charges and from `3/5` to `4/5` for Tonight’s release. The numerator counts threads needing attention.
 
 ![Mark a section completed, inspect pending and total counts, switch to Completed, and restore it to In progress.](docs/en/complete.gif)
 
