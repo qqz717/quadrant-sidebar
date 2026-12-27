@@ -2,9 +2,11 @@
 
 [简体中文](README.zh-CN.md) · [Agent install](#agent-install) · [Build and install](#build-and-install) · [Switch back](#switch-back)
 
-**One release, four projects. What needs attention first?** Set priorities, switch to the four-quadrant view, and bring threads from Storefront, Payments, Dashboard, and Notifications into one release section.
+**Four projects, one release. Which threads need you?** Group threads from Storefront, Payments, Dashboard, and Notifications by priority. See which agents are working, which need approval or input, and which finished or failed.
 
-![The same threads grouped by project on the left and by priority on the right, with all four quadrants, a release section and two subsections visible together.](docs/en/overview.gif)
+![The same threads grouped by project on the left and by priority on the right, with four quadrants and two section levels. The store thread finishes and both section counts update.](docs/en/overview.gif)
+
+Watch the first thread under **Tonight’s release**. When it goes from **Working** to **Done**, the unread result brings the pending count from **3/5** to **4/5**. Pending includes approvals, input requests, guest requests, and unread completions. Working and failed threads don’t count toward it.
 
 For **T3 Code desktop v0.1.18** · Unofficial frontend patch · Real sidebar, sample data and a simulated backend.
 
